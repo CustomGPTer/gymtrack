@@ -1,14 +1,10 @@
-Gym Track 1.0.1: fixes and polish.
+Gym Track 1.0.2
 
-- The rest alert now buzzes on time with the screen off, and keeps counting if Android restarts the app mid-rest.
-- Discarding or deleting a workout no longer closes an extra screen.
-- Importing stays open to show the result, runs in the background, skips Strong's rest-timer rows, keeps workout lengths, and never adds the same workout twice.
-- A new exercise made while adding exercises goes straight into your workout or routine.
-- Editing a past workout asks before leaving out unticked sets.
-- One-sided exercises can mark each set as left or right.
-- Rotations only move on once a workout is finished, decimal commas work in every number box, and photo deletes ask first.
-- Backups are always complete, restores check the file first, and check-in reminders carry on after a phone restart.
+- New: Gym Track Watch for Wear OS. Tick your next set, start a workout from your next routine and run the rest timer from your wrist. Install GymTrack-Watch.apk on the watch; it talks only to your phone over the watch connection.
+- Fixed: the 1RM table's weights for each rep count now match the estimate exactly.
+- Fixed: the progress recap refreshes straight away when you change the dates.
+- Fixed: deleting a gym now asks first, and the last gym can't be deleted.
+- Changing a new gym's unit swaps in the matching standard plates and dumbbells.
+- Better screen reader support for the setting choices.
 
-Adds two permissions: keep the phone awake during a rest countdown, and set reminders again after a restart.
-
-Installs over 1.0.0 and keeps everything.
+GymTrack.apk is for the phone. GymTrack-Watch.apk is for a Wear OS watch (Wear OS 3 or later) paired with that phone.
