@@ -43,6 +43,7 @@ Gym Track logs your sets in a couple of taps, remembers what you lifted last tim
 
 - **Official download:** [torusapps.com/gymtrack](https://torusapps.com/gymtrack/), with the app's screens, release notes and privacy X-ray.
 - **From GitHub:** the APK is attached to each release on the [Releases page](https://github.com/CustomGPTer/gymtrack/releases).
+- **Wear OS watch:** install `GymTrack-Watch.apk` on a Wear OS 3+ watch paired with your phone to tick sets, start your next routine and run the rest timer from your wrist.
 - **Needs:** Android 10 or later. **Works on:** phones, tablets, foldables.
 - **Updates:** the free [Torus Apps](https://torusapps.com/torusapps/) app installs every Torus app and keeps them up to date.
 
