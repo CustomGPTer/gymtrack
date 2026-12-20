@@ -1,9 +1,8 @@
-Gym Track 1.0.4
+Gym Track 1.0.5
 
-- Body measurements show in inches if you lift in pounds, and in centimetres if you lift in kilos. Measurement goals follow the same unit.
-- Fixed: the Body fat % tile showed "cm" under its value.
-- Fixed: a warm-up set could complete a reps goal (for example, 15 reps with the empty bar). Goals now count working sets only.
-- Fixed: imported distances from apps that give a unit per row (km, miles, yards) are now converted correctly.
-- History, summaries and the coach report mark added bodyweight load with + and assistance with −, so an assisted set never reads as weight lifted.
+- 15 new exercises: V-up, wall sit, dragon flag, reverse Nordic, Jefferson curl, sumo squat, landmine row, rear delt row, kettlebell windmill, Smith machine decline press, lat pullover machine, rack chin, hiking, yoga, Pilates and rock climbing. Over 360 exercises in all.
+- New muscle group: Shins. The tibialis raise now counts towards shins, and they show on the body map.
+- New set types: Rest-pause and Cluster. Both count as working sets, and both import and export with your history.
+- Updating keeps all your workouts; the new exercises are added alongside any of your own.
 
 GymTrack.apk is for the phone. GymTrack-Watch.apk is for a Wear OS watch (Wear OS 3 or later) paired with that phone.
