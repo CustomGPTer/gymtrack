@@ -27,7 +27,7 @@ Gym Track logs your sets in a couple of taps, remembers what you lifted last tim
 
 ### Progress you can see
 
-- **Over 360 exercises:** Each with drawings of the start and end positions, clear cues and your history.
+- **Over 380 exercises:** Each with drawings of the start and end positions, clear cues and your history.
 - **Records and charts:** Heaviest, estimated 1RM, best set volume and rep records, with trend charts and a muscle map.
 - **Body tracking:** Bodyweight, measurements and progress photos, which are encrypted on the phone and can sit behind a lock.
 - **Milestones, not streaks:** Celebrations for records and milestones, with no streak pressure.
