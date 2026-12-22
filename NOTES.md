@@ -1,8 +1,11 @@
-Gym Track 1.0.5
+Gym Track 1.1.0
 
-- 15 new exercises: V-up, wall sit, dragon flag, reverse Nordic, Jefferson curl, sumo squat, landmine row, rear delt row, kettlebell windmill, Smith machine decline press, lat pullover machine, rack chin, hiking, yoga, Pilates and rock climbing. Over 360 exercises in all.
-- New muscle group: Shins. The tibialis raise now counts towards shins, and they show on the body map.
-- New set types: Rest-pause and Cluster. Both count as working sets, and both import and export with your history.
-- Updating keeps all your workouts; the new exercises are added alongside any of your own.
+- Make a backup first, in More, Your data. This version upgrades your training log, and earlier versions can't open it afterwards.
+- 20 more exercises, 383 in all, with drawings, cues and details checked throughout.
+- Four new ready-made programmes, making eight: Machines A/B, Dumbbells only, Home strength and Return to training. Routines you've already made or changed stay as they are.
+- Assisted exercises and progression suggestions are worked out properly, and half-finished history edits are kept as drafts.
+- Check older logs finds imported sets that may need another look, such as weights recorded per dumbbell.
+- Backups, imports and photos are checked before anything is replaced.
+- Install the matching watch app too, if you use one.
 
-GymTrack.apk is for the phone. GymTrack-Watch.apk is for a Wear OS watch (Wear OS 3 or later) paired with that phone.
+Installs over the earlier version and keeps everything.
